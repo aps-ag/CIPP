@@ -86,8 +86,5 @@
   },
   "mimeTypes": {
     ".json": "text/json"
-  },
-  "networking": {
-    "allowedIpRanges": ["20.170.7.232/32"]
   }
 }
